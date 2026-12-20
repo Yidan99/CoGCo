@@ -2,11 +2,17 @@
 
 **Codec Guided Training-free Video-LLM Token Compressor**
 
-**ICLR 2027** · [Paper on OpenReview](https://openreview.net/forum?id=jfWwZNE7i3) · [PDF](https://openreview.net/pdf?id=jfWwZNE7i3) · [BibTeX](CoGCo.bib)
+**ICLR 2027** · [Paper on OpenReview](https://openreview.net/forum?id=jfWwZNE7i3) · [PDF](https://openreview.net/pdf?id=jfWwZNE7i3) · [BibTeX](CoGCo.bib) · [Video demo](#video-demo)
 
 Yidan Shen, Edward Ratner, Zhipeng Cai, Aakash Agarwal, Daryl Alfaro, Yu Wen, Xin Fu, Renjie Hu
 
 > **Code coming soon.** We will release the implementation in this repository.
+
+## Video demo
+
+https://github.com/user-attachments/assets/2224686f-e0dd-48dc-9d03-6b229a29005e
+
+[Download the original 1080p video](https://github.com/Yidan99/CoGCo/raw/refs/heads/main/CoGCo-Demo-v2.mp4) · 50 seconds · MP4
 
 ## What changes between frames?
 
