@@ -10,9 +10,9 @@ Yidan Shen, Edward Ratner, Zhipeng Cai, Aakash Agarwal, Daryl Alfaro, Yu Wen, Xi
 
 ## Video demo
 
-https://github.com/user-attachments/assets/2224686f-e0dd-48dc-9d03-6b229a29005e
+https://github.com/user-attachments/assets/652f5f6b-2c62-4bfe-a606-96c5b45a2f11
 
-[Download the original 1080p video](https://github.com/Yidan99/CoGCo/raw/refs/heads/main/CoGCo-Demo-v2.mp4) · 50 seconds · MP4
+[Download the original 1080p video](https://github.com/Yidan99/CoGCo/raw/refs/heads/main/CoGCo-Demo-v7.mp4) · 50 seconds · MP4
 
 ## What changes between frames?
 
